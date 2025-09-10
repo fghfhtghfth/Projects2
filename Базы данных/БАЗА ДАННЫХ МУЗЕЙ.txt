@@ -1,0 +1,18 @@
+Димректор- Просматривать редактировать и удалять 
+Кассир- просматривает  редактировать билет
+Сотрудники - просматривать редактировать Экспонат
+Посетитель -просматривать Экспонат билет
+
+
+CREATE GROUP director
+GRANT ALL PRIVILEGES ON DATABASE "Musey" to director;
+
+CREATE GROUP kassir
+GRANT SELECT,UPDATE  on "Билет" TO kassir
+
+CREATE GROUP sotrudnik
+GRANT SELECT,UPDATE  on "Экспонат" TO sotrudnik
+
+CRATE GROUP Posetitel
+GRANT SELECT on "Экспонат","Билет" to Posetitel
+

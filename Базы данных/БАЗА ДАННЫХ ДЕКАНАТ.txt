@@ -1,0 +1,17 @@
+CREATE group Decan;
+GRANT ALL PRIVILEGES ON DATABASE "decanat" to decan;
+
+CREATE group Prepods;
+GRANT SELECT,UPDATE  on "estimation" TO "prepods"
+
+CREATE GROUP students_EF
+Grant Select on "estimation","groups","student","discipline" To  students_EF;
+
+Create group administrats
+Grant SELECT ON  "discipline","estimation","faculty","groups","lastname","name","participants","student","teacher" to administrats;
+
+Create group director
+Grant SELECT ON  "discipline","estimation","faculty","groups","lastname","name","participants","student","teacher" to director
+
+Create group safkafedr
+Grant SELECT,update ON  "discipline","estimation","faculty","groups","lastname","name","participants","student","teacher" to safkafedr

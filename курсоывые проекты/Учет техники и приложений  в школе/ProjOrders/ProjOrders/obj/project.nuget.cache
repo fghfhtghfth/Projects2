@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "H/Yby4fCyI4hnk6PzPl0lMvvfTcuytg2aBZLZHFV1mu7otqZQ/Gcy+aj/W/dc0oecfPHFEmGni2tiR9chFZlrw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\alix2\\OneDrive\\Рабочий стол\\ProjOrders\\ProjOrders\\ProjOrders.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alix2\\.nuget\\packages\\system.configuration.configurationmanager\\8.0.0\\system.configuration.configurationmanager.8.0.0.nupkg.sha512",
+    "C:\\Users\\alix2\\.nuget\\packages\\system.data.oledb\\8.0.0\\system.data.oledb.8.0.0.nupkg.sha512",
+    "C:\\Users\\alix2\\.nuget\\packages\\system.diagnostics.performancecounter\\8.0.0\\system.diagnostics.performancecounter.8.0.0.nupkg.sha512",
+    "C:\\Users\\alix2\\.nuget\\packages\\system.security.cryptography.protecteddata\\8.0.0\\system.security.cryptography.protecteddata.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
